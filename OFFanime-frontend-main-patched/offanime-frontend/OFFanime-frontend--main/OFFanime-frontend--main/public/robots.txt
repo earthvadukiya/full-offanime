@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Disallow: /watch/
+Disallow: /search/
+
+# Allow Googlebot to crawl everything else including sitemaps
+User-agent: Googlebot
+Allow: /
+Disallow: /watch/
+Disallow: /search/
+
+Sitemap: https://offanime.cc/sitemap.xml
